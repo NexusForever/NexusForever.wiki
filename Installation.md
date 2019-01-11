@@ -1,5 +1,14 @@
 This guide is a quick run through on how to setup NexusForever.
 
+**Table of Contents**
+* [Prerequisites](#prerequisites)
+* [Building](#building)
+* [Database Files](#database-files)
+* [Game Table Files](#game-table-files)
+* [Configuration File](#configuration-files)
+* [Account Creation](#account-creation)
+* [Launching](#launching)
+
 ### Prerequisites
 * Visual Studio 2017 with .NET Core 2.2 and C# 7.3
 * MySQL or MariaDB server
