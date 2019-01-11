@@ -1,7 +1,7 @@
 This guide is a quick run through on how to setup NexusForever.
 
 ### Prerequisites
-* Visual Studio 2017 with .NET Core 2.1 and C# 7.3
+* Visual Studio 2017 with .NET Core 2.2 and C# 7.3
 * MySQL or MariaDB server
 * WildStar 16042 client
 * WildStar Studio
@@ -30,18 +30,26 @@ INSERT INTO `server` VALUES ('NexusForever', '127.0.0.1', 24000, 0);
 ### Game Table Files
 WildStar uses client side game tables (similar to dbc or db2 files from World of Warcraft) to supply the client with various bits of information about items, quest, spells, ect..., NexusForever utilises this information as well.  
 
-With WildStar Studio loaded click the `Load` button, in the open dialog box find your installation path for WildStar, select `ClientData.index` inside the `Patch` folder.  
-In the new tree view select the `DB` folder, the click the `Extract filtered` button, in the new window that opens make sure the `Export tables as .csv` box isn't ticked and click `Extract`.  
+With [WildStar Studio](https://bitbucket.org/Celess/wildstar-studio-f2p) loaded: 
+1. Click the `Load` button
+2. In the open dialog box find your installation path for WildStar, select `ClientData.index` inside the `Patch` folder.
+3. In the new tree view select the `DB` folder, the click the `Extract filtered` button. 
+4. In the new window that opens make sure the `Export tables as .csv` box isn't ticked and click `Extract`.  
 
 If done successfully you'll find a directory full of `.tbl` files found in `...\out\DB` of your WildStar Studio directory, copy these files to your NexusForever world server build folder in a directory called `tbl`.
+
+Repeat the above process for `ClientDataEN.index` and extract `en-US.bin` file (There are also French and German versions - FR and DE respectively). Ensure this file is also copied to the `tbl` directory of your NExusForever world server.
 
 _In the future a dedicated tool will be supplied with NexusForever that can do this process in a single action._
 
 ***
 
 ### Configuration Files
-In the build folders for the 3 separate servers you'll find a configuration JSON file, `StsServer.example.json`, `AuthServer.example.json` and `WorldServer.example.json` respectively, copy or rename these files by removing the `.example` extension.  
-Update the MySQL information in both these configuration files to match the 3 databases created earlier.   
+In the build folders for the 3 separate servers you'll find a configuration JSON file: 
+* `StsServer.example.json`
+* `AuthServer.example.json`
+* `WorldServer.example.json`
+Copy or rename these files by removing the `.example` extension. Update the MySQL information in both these configuration files to match the 3 databases created earlier.   
 
 With this information set correctly the STS, auth and world servers should start successfully.
 
@@ -49,7 +57,9 @@ With this information set correctly the STS, auth and world servers should start
 
 ### Account Creation
 In order to login to the server you'll need to create an account, this can be achieved from the world server console.  
-You can use the `accountcreate` command to achieve this, the command takes 2 parameters of a email/username and password.  
+You can use the `account create` subcommand to achieve this, the command takes 2 parameters of a email/username and password.  
+e.g. `account create NexusForever 123` would create an account with username NexusForever and password of 123.
+
 With an account created you can now use it to login to the server from the main menu of WildStar.
 
 ***
