@@ -12,8 +12,8 @@ This guide is a quick run through on how to setup NexusForever.
 ### Prerequisites
 * [Visual Studio 2017](https://visualstudio.microsoft.com/downloads/) with [.NET Core 2.2 ](https://dotnet.microsoft.com/download/dotnet-core/2.2)and C# 7.3
 * [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) server
-* WildStar 16042 client
 * [WildStar Studio](https://bitbucket.org/Celess/wildstar-studio-f2p)
+* WildStar 16042 client
 
 ***
 
