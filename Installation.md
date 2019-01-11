@@ -49,6 +49,7 @@ In the build folders for the 3 separate servers you'll find a configuration JSON
 * `StsServer.example.json`
 * `AuthServer.example.json`
 * `WorldServer.example.json`
+
 Copy or rename these files by removing the `.example` extension. Update the MySQL information in both these configuration files to match the 3 databases created earlier.   
 
 With this information set correctly the STS, auth and world servers should start successfully.
