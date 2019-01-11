@@ -10,10 +10,10 @@ This guide is a quick run through on how to setup NexusForever.
 * [Launching](#launching)
 
 ### Prerequisites
-* Visual Studio 2017 with .NET Core 2.2 and C# 7.3
-* MySQL or MariaDB server
+* [Visual Studio 2017](https://visualstudio.microsoft.com/downloads/) with [.NET Core 2.2 ](https://dotnet.microsoft.com/download/dotnet-core/2.2)and C# 7.3
+* [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) server
 * WildStar 16042 client
-* WildStar Studio
+* [WildStar Studio](https://bitbucket.org/Celess/wildstar-studio-f2p)
 
 ***
 
@@ -39,7 +39,7 @@ INSERT INTO `server` VALUES ('NexusForever', '127.0.0.1', 24000, 0);
 ### Game Table Files
 WildStar uses client side game tables (similar to dbc or db2 files from World of Warcraft) to supply the client with various bits of information about items, quest, spells, ect..., NexusForever utilises this information as well.  
 
-With [WildStar Studio](https://bitbucket.org/Celess/wildstar-studio-f2p) loaded: 
+With WildStar Studio loaded: 
 1. Click the `Load` button
 2. In the open dialog box find your installation path for WildStar, select `ClientData.index` inside the `Patch` folder.
 3. In the new tree view select the `DB` folder, the click the `Extract filtered` button. 
