@@ -1,5 +1,5 @@
 Linux instructions have been provided [ahoiahoi](https://github.com/ahoiahoi), no support outside of this page will be given at this time.  
-More information is provided on the [Windows](https://github.com/Rawaho/NexusForever/wiki/Installation) installation page.
+More information is provided on the [Windows](https://github.com/NexusForever/NexusForever/wiki/Installation) installation page.
 
 _Current instructions are for the **develop** branch_
 
@@ -7,7 +7,7 @@ _Current instructions are for the **develop** branch_
 ```
 mkdir ${HOME}/git
 cd ${HOME}/git
-git clone https://github.com/Rawaho/NexusForever.git
+git clone https://github.com/NexusForever/NexusForever.git
 cd NexusForever/Source
 git checkout develop
 framework_version=$(sed -n 's/.*>\(.*[0-9].[0-9]\).*/\1/p' NexusForever.Shared/NexusForever.Shared.csproj)
