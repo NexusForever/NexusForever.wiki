@@ -1,6 +1,9 @@
 Linux instructions have been provided [ahoiahoi](https://github.com/ahoiahoi), no support outside of this page will be given at this time.  
 More information is provided on the [Windows](https://github.com/NexusForever/NexusForever/wiki/Installation) installation page.
 
+Use your distributions package manager or download the runtime at https://aka.ms/dotnet-download
+
+
 _Current instructions are for the **develop** branch_
 
 ### Server Setup
