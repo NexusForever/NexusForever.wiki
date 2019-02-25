@@ -1,36 +1,43 @@
 Linux instructions have been provided [ahoiahoi](https://github.com/ahoiahoi), no support outside of this page will be given at this time.  
 More information is provided on the [Windows](https://github.com/Rawaho/NexusForever/wiki/Installation) installation page.
 
+_Current instructions are for the **develop** branch_
+
 ### Server Setup
 ```
 mkdir ${HOME}/git
 cd ${HOME}/git
 git clone https://github.com/Rawaho/NexusForever.git
 cd NexusForever/Source
-
+git checkout develop
+framework_version=$(sed -n 's/.*>\(.*[0-9].[0-9]\).*/\1/p' NexusForever.Shared/NexusForever.Shared.csproj)
 for server in WorldServer StsServer AuthServer; do 
         cd NexusForever.${server}
         cat ${server}.example.json > ${server}.json
-        ln -s ${PWD}/${server}.json ${PWD}/bin/Debug/netcoreapp2.1/${server}.json
-        sed -i -e 's/"Database": ".*/"Database": "nexus"/' ${server}.json
+        ln -s ${PWD}/${server}.json ${PWD}/bin/Debug/${framework_version}/${server}.json
         cd ..
 done
 
 cd NexusForever.WorldServer/
+sed -i -e "s|\(.*MapPath\": \"\)\(.*\)|\1$PWD/\2|" WorldServer.json
 cp -a /path/to/tbl/files .
-ln -s ${PWD}/tbl/ ${PWD}/bin/Debug/netcoreapp2.1/
+ln -s ${PWD}/tbl/ ${PWD}/bin/Debug/${framework_version}/
+cd ..
+
+export TERM=xterm
+cd NexusForever.MapGenerator/
+dotnet run /path/to/wildstar_directory/WildStar/Patch/
+cp -a output ../NexusForever.WorldServer/map
+cd ..
+
 ```
 
-### Database Setup
+### Database Setup (**careful, drops existing nexus databases!**)
+
 ```
-cd ${HOME/git/NexusForever/Database/
-
-mysql -e "create database nexus;"
-mysql -D mysql -e "grant all on nexus.* to 'nexusforever'@'127.0.0.1' identified by 'nexusforever';"
-mysql -D nexus < Base/*.sql
-mysql -D nexus < Updates/*/*.sql
-
-mysql -D nexus -e "INSERT INTO server(name, host, port, type) VALUES ('NexusForever', '--insert-server-ip--', 24000, 0);"
+cd ${HOME}/git/NexusForever/Database/
+chmod 755 ./scripts/bootstrap.sh
+./scripts/bootstrap.sh
 ```
 
 ### Launching the Server
