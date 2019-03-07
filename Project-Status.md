@@ -1,1 +1,16 @@
-Uh oh, cupcake! It looks like this page doesn't exist yet.
+The Nexus Forever project is incomplete, but well underway. The devs are working hard every day to implement more features to the game. 
+
+So far, you can [[create your own server|Server-Setup-Guide]] or [[join an existing one|Server-Join-Guide]] to see for yourself how much of the game has been rebuilt. Be sure to check out the [[list of teleport locations|List-of-Teleport-Locations]] and [[list of in-game commands|List-of-In-Game-Commands]] to help you navigate the game.
+
+Here are some things that have been implemented so far:
+
+* **The World** -- You can run around the open world anywhere you like!
+* **Items** -- Spawn any item in your inventory by looking up its item ID.
+* **Chat** -- Including channels, emotes, and whispers. 
+* **Housing** -- Basic housing functionality including skyplots, UI, vendor, and item placement/scaling. 
+* **Holo Wardrobe** -- Equip any outfit item (even unreleased ones!), save outfits, and grant yourself every dye in the game.
+* **Skills** -- Basic skill, Ability Point, and AMP functionality.
+* **Addons** -- Most user-made addons should function just like they did in the live game.
+* **Titles, reputation, rapid transport, datacubes, and more!**
+
+If you want to know more about the project, be sure to check out the [[FAQ|Frequently-Asked-Questions]].
