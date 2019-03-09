@@ -10,7 +10,8 @@ Here are some things that have been implemented so far:
 * **Housing** -- Basic housing functionality including skyplots, UI, vendor, and item placement/scaling. 
 * **Holo Wardrobe** -- Equip any outfit item (even unreleased ones!), save outfits, and grant yourself every dye in the game.
 * **Skills** -- Basic skill, Ability Point, and AMP functionality.
+* **Mounts** -- Summon mounts and customize them with flair.
 * **Addons** -- Most user-made addons should function just like they did in the live game.
-* **Titles, reputation, rapid transport, datacubes, and more!**
+* **Titles, reputation, rapid transport, datacubes, pets, and more!**
 
 If you want to know more about the project, be sure to check out the [[FAQ|Frequently-Asked-Questions]].
