@@ -7,6 +7,10 @@ WIP BUG TEMPLATE
 
 **Occurrence:** Once, sometimes, or always
 
+**OS:** The operating system you're using.
+
+**Branch/Commit:** The version of NF you're running (master or develop) and the latest commit (if you don't know this, just leave it blank)
+
 **STR:**  Steps to reproduce. A detailed guide to help a dev reproduce the exact situation where you encountered the bug.
 
 **Observed:** Brief summary of the bugged behavior
@@ -26,6 +30,10 @@ You can also attach screenshots if applicable.
 **Description:** Cassian and Human Exile character models, both male and female, are missing their eyes in-game. The eyes are visible as expected in character creation, but vanish upon first login. The issue persists through relog. Note that eyes appear and function normally when the first skin tone option is chosen during character creation. All other skin tone options result in missing eyes upon login.
 
 **Occurrence:** Always
+
+**OS:** Windows 7
+
+**Branch/Commit:** develop/ca11cbf
 
 **STR:**  
 
