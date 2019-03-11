@@ -3,6 +3,8 @@ WIP BUG TEMPLATE
 
 **Title:** A brief summary of the issue. It helps to include identifying categories, such as UI, Faction, World, Housing, etc. 
 
+**Date:** The date you encountered this bug.
+
 **Description:** A full description of the issue. Be sure to clearly describe all relevant information.
 
 **Occurrence:** Once, sometimes, or always
@@ -26,6 +28,8 @@ You can also attach screenshots if applicable.
 **EXAMPLE BUG**
 
 **Title:** Character-Cassian/Human-Models missing eyes after creation 
+
+**Date:** 03/11/2019
 
 **Description:** Cassian and Human Exile character models, both male and female, are missing their eyes in-game. The eyes are visible as expected in character creation, but vanish upon first login. The issue persists through relog. Note that eyes appear and function normally when the first skin tone option is chosen during character creation. All other skin tone options result in missing eyes upon login.
 
