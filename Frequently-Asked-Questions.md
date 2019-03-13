@@ -26,7 +26,9 @@ There is no set finish date for the project yet. It's a large task, and it will 
 ***
 
 
-Who is in charge of the project?
+**Is this the same as the Arctium project?**
+
+No. The Arctium WildStar sandbox is a separate, closed source project. It is not associated with Nexus Forever, and is being developed independently. However, the two projects do share resources and discoveries. 
 
 
 ***
