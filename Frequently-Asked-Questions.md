@@ -42,6 +42,14 @@ The best way to stay informed about the project is to join the [[Nexus Forever D
 ***
 
 
+**Will we be able to add custom content to the game?**
+
+Eventually, yes. The goal is to eventually make it possible to edit the client and allow people to add their own custom content. However, this particular feature is still a long way off. 
+
+
+***
+
+
 **Does Nexus Forever take donations?**
 
 No. Nexus Forever is a fan project. The developers are working in their free time out of love for the game, not for monetary gain. No Nexus Forever dev will _ever_ ask for donations. 
