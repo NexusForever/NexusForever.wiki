@@ -1,1 +1,5 @@
-Uh oh, cupcake! It looks like this page doesn't exist yet.
+Windows Setup:
+https://github.com/NexusForever/NexusForever/wiki/Installation
+
+Linux Setup:
+https://github.com/NexusForever/NexusForever/wiki/Linux-Installation
