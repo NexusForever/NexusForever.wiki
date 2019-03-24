@@ -4,6 +4,7 @@ This guide is a quick run through on how to setup NexusForever.
 * [Prerequisites](#prerequisites)
 * [Building](#building)
 * [Database Files](#database-files)
+* [Base Map Files](#base-map-files)
 * [Game Table Files](#game-table-files)
 * [Configuration File](#configuration-files)
 * [Account Creation](#account-creation)
@@ -12,7 +13,6 @@ This guide is a quick run through on how to setup NexusForever.
 ### Prerequisites
 * [Visual Studio 2017](https://visualstudio.microsoft.com/downloads/) with [.NET Core 2.2 ](https://dotnet.microsoft.com/download/dotnet-core/2.2)and C# 7.3
 * [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) server
-* [WildStar Studio](https://bitbucket.org/Celess/wildstar-studio-f2p)
 * WildStar 16042 client
 
 ***
@@ -36,20 +36,28 @@ INSERT INTO `server` VALUES ('NexusForever', '127.0.0.1', 24000, 0);
 
 ***
 
+### Base Map Files
+Base maps are generated files used by NexusForever that contain various bits of information about the maps in Wildstar including grid, zone and terrain height information.
+
+The base maps can be generated using the `MapGenerator` which is included as part of the solution.  
+The `MapGenerator` takes 2 launch parameters, the first being the path to your WildStar clients `patch` folder and the second being the operation flags, a flag of 2 will generate the base maps.
+```
+NexusForever.MapGenerator "C:\Program Files (x86)\NCSOFT\WildStar\Patch" 2
+```
+
+Once the process completes you'll find a folder called `map` in the same folder as the `MapGenerator` executable containing many `.nfmap` files, copy this folder to your NexusForever world server build folder.
+
+***
+
 ### Game Table Files
 WildStar uses client side game tables (similar to dbc or db2 files from World of Warcraft) to supply the client with various bits of information about items, quest, spells, ect..., NexusForever utilises this information as well.  
 
-With WildStar Studio loaded: 
-1. Click the `Load` button
-2. In the open dialog box find your installation path for WildStar, select `ClientData.index` inside the `Patch` folder.
-3. In the new tree view select the `DB` folder, the click the `Extract filtered` button. 
-4. In the new window that opens make sure the `Export tables as .csv` box isn't ticked and click `Extract`.  
+We can use the `MapGenerator` from the previous step to extract the game tables from the client, the only difference is the operation flag, a flag of 1 will extract the game tables.
+```
+NexusForever.MapGenerator "C:\Program Files (x86)\NCSOFT\WildStar\Patch" 1
+```
 
-If done successfully you'll find a directory full of `.tbl` files found in `...\out\DB` of your WildStar Studio directory, copy these files to your NexusForever world server build folder in a directory called `tbl`.
-
-Repeat the above process for `ClientDataEN.index` and extract `en-US.bin` file (There are also French and German versions - FR and DE respectively). Ensure this file is also copied to the `tbl` directory of your NExusForever world server.
-
-_In the future a dedicated tool will be supplied with NexusForever that can do this process in a single action._
+Once the process completes you'll find a folder called `tbl` in the same folder as the `MapGenerator` executable containing many `.tbl` files and one or more `.bin` localisation files depending on the amount of client languages you have installed, copy this folder to your NexusForever world server build folder.
 
 ***
 
