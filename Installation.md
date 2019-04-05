@@ -31,7 +31,7 @@ With the base files executed you now need to execute all the SQL files found in 
 
 The final step is to add the world server information to the `server` table found in `nexus_forever_auth`, by default this should be:  
 ```
-INSERT INTO `server` VALUES ('NexusForever', '127.0.0.1', 24000, 0);
+INSERT INTO `server` (`name`, `host`, `port`, `type`) VALUES ('NexusForever', '127.0.0.1', 24000, 0);
 ```
 
 ***
