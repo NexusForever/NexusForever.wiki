@@ -12,6 +12,8 @@ Here are some things that have been implemented so far:
 * **Skills** -- Basic skill, Ability Point, and AMP functionality.
 * **Mounts** -- Summon mounts and customize them with flair. [[Click here|Mounts-List]] for a list of mounts.
 * **Addons** -- Most user-made addons should function just like they did in the live game.
+* **Mail** -- Send and receive mail, items, and money.
+* **Contacts** -- Send friend requests and whispers to other players.
 * **Titles, reputation, rapid transport, datacubes, pets, and more!**
 
 If you want to know more about the project, be sure to check out the [[FAQ|Frequently-Asked-Questions]].
