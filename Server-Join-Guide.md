@@ -12,7 +12,7 @@ To make a copy:
 4. Right-click somewhere else in the containing folder.
 5. Select **Paste**.
 6. Wait for the copy to finish (this could take several minutes).
-7. Rename the new copy to differentiate it from the original. Example: WildStar (Sever Name).
+7. Rename the new copy to differentiate it from the original. Example: WildStar (Server Name).
 
 ## Redirecting Your Client to A Test Server
 
@@ -25,10 +25,10 @@ This should start the game and get you as far as the WildStar login screen. If y
 
 ## Making An Account
 
-The process for making an account varies from server to sever. Some have default accounts you can log into, while others have a process for setting up your own. Consult the readme file for the test server you're trying to connect to for details on this.
+The process for making an account varies from server to server. Some have default accounts you can log into, while others have a process for setting up your own. Consult the readme file for the test server you're trying to connect to for details on this.
 
 ## Orienting Yourself In-Game
 
-Once you're in-game, you can begin to explore all the content that's been implemented so far (click [[here|Project-Status]]. for a list). Be sure to check out the [[list of in-game commands|List-of-In-Game-Commands]] to help you get started. 
+Once you're in-game, you can begin to explore all the content that's been implemented so far (click [[here|Project-Status]] for a list). Be sure to check out the [[list of in-game commands|List-of-In-Game-Commands]] to help you get started. 
 
 If you come across a bug while exploring, you can submit a bug using our [[bug submission guide|Bug-Submission-Guide]]. 
