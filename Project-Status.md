@@ -5,7 +5,7 @@ So far, you can [[create your own server|Server-Setup-Guide]] or [[join an exist
 Here are some things that have been implemented so far:
 
 * **The World** -- You can run around the open world anywhere you like! [[Click here|List-of-Teleport-Locations]] for a list of teleport locations. 
-* **Items** -- Spawn any item in your inventory by looking up its item ID.
+* **Items** -- Spawn any item in your inventory by looking up its item ID. Most "usable" items function correctly.
 * **Chat** -- Including channels, emotes, and whispers. 
 * **Housing** -- Basic housing functionality including skyplots, UI, vendor, and item placement/scaling. 
 * **Holo Wardrobe** -- Equip any outfit item (even unreleased ones!), save outfits, and grant yourself every dye in the game.
