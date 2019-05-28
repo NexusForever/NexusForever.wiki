@@ -4,7 +4,7 @@ So far, you can [[create your own server|Server-Setup-Guide]] or [[join an exist
 
 Here are some things that have been implemented so far:
 
-* **The World** -- You can run around the open world anywhere you like! [[Click here|List-of-Teleport-Locations]] for a list of teleport locations. 
+* **The World** -- You can run around the open world anywhere you like (now with a day/night cycle)! [[Click here|List-of-Teleport-Locations]] for a list of teleport locations. 
 * **Items** -- Spawn any item in your inventory by looking up its item ID. Most "usable" items function correctly.
 * **Chat** -- Including channels, emotes, and whispers. 
 * **Housing** -- Basic housing functionality including skyplots, UI, vendor, and item placement/scaling. Build with ANY decor iten, including ones never released on Live!
@@ -14,6 +14,6 @@ Here are some things that have been implemented so far:
 * **Addons** -- Most user-made addons should function just like they did in the live game.
 * **Mail** -- Send and receive mail, items, and money.
 * **Contacts** -- Send friend requests and whispers to other players.
-* **Titles, reputation, rapid transport, datacubes, pets, and more!**
+* **Titles, reputation, rapid transport, datacubes, pets, mail, and more!**
 
 If you want to know more about the project, be sure to check out the [[FAQ|Frequently-Asked-Questions]].
