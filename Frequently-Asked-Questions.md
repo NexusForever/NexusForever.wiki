@@ -68,7 +68,7 @@ Yes! There are a number of ways you can help. For more information, check out [[
 
 **Will Nexus Forever host an official server?**
 
-No. Nexus Forever is simply an emulator. The focus of the project is to rebuild the server from scratch so other people can use it to host their own servers. 
+No. Nexus Forever is simply an emulator. The focus of the project is to rebuild the server from scratch so other people can use it to host their own. 
 
 
 ***
