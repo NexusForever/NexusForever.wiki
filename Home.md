@@ -1,6 +1,6 @@
 Welcome to the NexusForever wiki!
 
-Nexus Forever is a fan project designed to reverse-engineer the now-defunct WildStar Online video game. The goal is to recreate the game exactly as it existed at the time of its shutdown. Nexus Forever is an _open source_ project, meaning anyone can contribute. No contribution is too small! To find out more about the project, and how you can help, see the links below.
+Nexus Forever is a fan project designed to reverse-engineer the now-defunct WildStar Online video game. The goal is to recreate the server exactly as it existed at the time of its shutdown. Nexus Forever is an _open source_ project, meaning anyone can contribute. No contribution is too small! To find out more about the project, and how you can help, see the links below.
 
 **What would you like to do?**
 
