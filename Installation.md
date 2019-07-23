@@ -11,7 +11,7 @@ This guide is a quick run through on how to setup NexusForever.
 * [Launching](#launching)
 
 ### Prerequisites
-* [Visual Studio 2017](https://visualstudio.microsoft.com/downloads/) with [.NET Core 2.2 ](https://dotnet.microsoft.com/download/dotnet-core/2.2)and C# 7.3
+* [Visual Studio 2019](https://visualstudio.microsoft.com/downloads/) with [.NET Core 2.2 ](https://dotnet.microsoft.com/download/dotnet-core/2.2)and C# 7.3
 * [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) server
 * WildStar 16042 client
 
@@ -40,9 +40,10 @@ INSERT INTO `server` (`name`, `host`, `port`, `type`) VALUES ('NexusForever', '1
 Base maps are generated files used by NexusForever that contain various bits of information about the maps in Wildstar including grid, zone and terrain height information.
 
 The base maps can be generated using the `MapGenerator` which is included as part of the solution.  
-The `MapGenerator` takes 2 launch parameters, the first being the path to your WildStar clients `patch` folder and the second being the operation flags, a flag of 2 will generate the base maps.
+The `MapGenerator` takes 2 launch parameters, the first being the path to your WildStar clients `patch` folder and the second being the operation flags, a flag of 2 will generate the base maps.  
+**Note: Multi threaded generation is currently broken, you can force a single thread with flag 4**
 ```
-NexusForever.MapGenerator "C:\Program Files (x86)\NCSOFT\WildStar\Patch" 2
+NexusForever.MapGenerator "C:\Program Files (x86)\NCSOFT\WildStar\Patch" 6
 ```
 
 Once the process completes you'll find a folder called `map` in the same folder as the `MapGenerator` executable containing many `.nfmap` files, copy this folder to your NexusForever world server build folder.
