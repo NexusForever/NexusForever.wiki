@@ -40,10 +40,9 @@ INSERT INTO `server` (`name`, `host`, `port`, `type`) VALUES ('NexusForever', '1
 Base maps are generated files used by NexusForever that contain various bits of information about the maps in Wildstar including grid, zone and terrain height information.
 
 The base maps can be generated using the `MapGenerator` which is included as part of the solution.  
-The `MapGenerator` takes 2 launch parameters, the first being the path to your WildStar clients `patch` folder and the second being the operation flags, a flag of 2 will generate the base maps.  
-**Note: Multi threaded generation is currently broken, you can force a single thread with flag 4**
+The `MapGenerator` can take many parameters but the key ones are the path to your WildStar clients `patch` folder and the mode, using the generation mode will generate the base maps.  
 ```
-NexusForever.MapGenerator "C:\Program Files (x86)\NCSOFT\WildStar\Patch" 6
+NexusForever.MapGenerator --i "C:\Program Files (x86)\NCSOFT\WildStar\Patch" --g
 ```
 
 Once the process completes you'll find a folder called `map` in the same folder as the `MapGenerator` executable containing many `.nfmap` files, copy this folder to your NexusForever world server build folder.
@@ -53,9 +52,9 @@ Once the process completes you'll find a folder called `map` in the same folder 
 ### Game Table Files
 WildStar uses client side game tables (similar to dbc or db2 files from World of Warcraft) to supply the client with various bits of information about items, quest, spells, ect..., NexusForever utilises this information as well.  
 
-We can use the `MapGenerator` from the previous step to extract the game tables from the client, the only difference is the operation flag, a flag of 1 will extract the game tables.
+We can use the `MapGenerator` from the previous step to extract the game tables from the client, the only difference is the mode, using the extraction mode will extract the game tables.
 ```
-NexusForever.MapGenerator "C:\Program Files (x86)\NCSOFT\WildStar\Patch" 1
+NexusForever.MapGenerator --i "C:\Program Files (x86)\NCSOFT\WildStar\Patch" --e
 ```
 
 Once the process completes you'll find a folder called `tbl` in the same folder as the `MapGenerator` executable containing many `.tbl` files and one or more `.bin` localisation files depending on the amount of client languages you have installed, copy this folder to your NexusForever world server build folder.
