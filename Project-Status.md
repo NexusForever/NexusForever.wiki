@@ -7,7 +7,7 @@ Here are some things that have been implemented so far:
 * **The World** -- You can run around the open world anywhere you like (now with a day/night cycle)! [[Click here|List-of-Teleport-Locations]] for a list of teleport locations. 
 * **Items** -- Spawn any item in your inventory by looking up its item ID. Most "usable" items function correctly.
 * **Chat** -- Including channels, emotes, and whispers. 
-* **Housing** -- Basic housing functionality including skyplots, UI, vendor, and item placement/scaling. Build with ANY decor iten, including ones never released on Live!
+* **Housing** -- Basic housing functionality including skyplots, UI, vendor, and item placement/scaling. Build with ANY decor iten, including ones never released on Live! Decor linking and dyeing is now functional, along with the first work on housing plugs. 
 * **Holo Wardrobe** -- Equip any outfit item (even unreleased ones), save outfits, and grant yourself every dye in the game.
 * **Skills** -- Basic skill, Ability Point, and AMP functionality.
 * **Mounts** -- Summon mounts and customize them with flair. [[Click here|Mounts-List]] for a list of mounts.
