@@ -17,6 +17,43 @@ Commands are listed in **bold**. Associated subcommands are listed in _italic_.
 
 ***
 
+* **!achievement** -- Locked command, only available to higher tier member roles.    
+
+***
+
+* **!broadcast** -- Locked command, only available to higher tier member roles.  
+
+***
+
+* **!character** -- Brings up a list of commands available for character progression.    
+* _addxp [amount]_ -- Adds the specified amount of experience points to your character. 
+* _level [value]_ -- Boosts your character to the specified level. 
+
+***
+
+* **!currency** -- Brings up a list of commands that allow you to grant yourself various in-game currencies.   
+* _add [Currency ID] [amount]_ -- Adds a specified amount of the indicated currency to your character.
+* _list_ -- Lists available types of currency along with their IDs.
+
+***
+
+* **!disable** -- Locked command, only available to higher tier member roles.      
+
+***
+
+* **!door** -- A command that allows you to manipulate in-world doors.   
+* _open_ -- Opens all doors within a 10m range.
+* _close_ -- Closes all doors within a 10m range.
+
+***
+
+* **!entitlement** -- Brings up a list of commands that allows you to grant account and character entitlements.  
+* _account [Entitlement ID] [amount]_ -- Grants the specified amount of a particular account entitlement.
+* _character [Entitlement ID] [amount]_ -- Grants the specified amount of a particular character entitlement.
+* _list_ -- Lists all entitlements currently applied to your account and character.
+
+***
+
 * **!generic** -- A command used for specific account unlocks.
 * _unlock [genericUnlockEntryId]_ -- Generates a single unlock according to its ID.
 * _unlockall_ -- Unlocks all entries for that type. (NOTE: The only one available currently is !generic unlockall 1, which unlocks all dyes for the holodwardrobe).
@@ -40,12 +77,17 @@ Commands are listed in **bold**. Associated subcommands are listed in _italic_.
 
 * **!item** -- Handles all subcommands related to in-game items.
 * _add [itemid] [quantity]_ -- Adds a specific item in a specific quantity to your inventory.
+* _find [Item Name]_ -- Search for an item by name or keyword.
 
 > TIP: The [Galaxy Library](https://www.curseforge.com/wildstar/ws-addons/galaxy-library) addon is a helpful way to look up item IDs while in-game. The jabbithole website is also a good online source. 
 
 ***
 
 **!loc** or **!location** -- Returns your current coordinates. Useful for bug reports. 
+
+***
+
+* **!movement** -- Brings up a series of commands that modify NPC movement.    
 
 ***
 
@@ -62,6 +104,25 @@ Commands are listed in **bold**. Associated subcommands are listed in _italic_.
 
 **!pet** -- Handles all subcommands related to cosmetic pets.
 _unlockflair [petFlairid]_ -- Unlocks a specific pet flair.
+
+***
+
+* **!quest** -- Brings up a list of commands that allow you to manipulate in-game quests.    
+* _add [Quest ID]_ -- Grants the specified quest to your character.
+* _achieve [Quest ID]_ -- Completes all objectives for the specified quest.
+* _achieveobjective [Quest ID] [Objective ID]_ -- Completes a single objective for the specified quest. 
+
+***
+
+* **!realm** -- Locked command, only available to higher tier member roles.      
+
+***
+
+* **!save** -- Locked command, only available to higher tier member roles.    
+
+***
+
+* **!spell** -- Brings up a list of commands to manipulate spells.    
 
 ***
 
