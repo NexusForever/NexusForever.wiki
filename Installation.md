@@ -18,6 +18,7 @@ This guide is a quick run through on how to setup NexusForever.
 ***
 
 ### Building
+Switch to the develop branch for all the newest features.
 The build process for NexusForever is straightforward, with the solution loaded in Visual Studio you only need to restore the NuGet packages and build the solution.  
 
 ***
@@ -26,10 +27,12 @@ The build process for NexusForever is straightforward, with the solution loaded 
 The database layout for NexusForever revolves around 3 separate databases, authentication, character and world.  
 The authentication database includes account information for all realms, the character database includes realm dependent information such as characters and guilds for a single realm and finally the world database includes static information shared by all realms such as unit spawns.  
 
+**If you've switched to the develop branch you can simply build and run the world server executable to populate the databases. In this case, you can skip ahead to the next section.**
+#### Obsolete
 You want to execute the 3 base SQL files found in `...\Database\Base` of your NexusForever repository directory on 3 separate databases, by default these are `nexus_forever_auth`, `nexus_forever_character` and `nexus_forever_world`.  
 With the base files executed you now need to execute all the SQL files found in the `...Database\Updates` on the respective database in order by date.  
 
-The final step is to add the world server information to the `server` table found in `nexus_forever_auth`, by default this should be:  
+The final step is to add the world server information to the `server` table found in `nexus_forever_auth`, by default this should be:
 ```
 INSERT INTO `server` (`name`, `host`, `port`, `type`) VALUES ('NexusForever', '127.0.0.1', 24000, 0);
 ```
