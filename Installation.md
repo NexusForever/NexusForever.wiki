@@ -11,7 +11,7 @@ This guide is a quick run through on how to setup NexusForever.
 * [Launching](#launching)
 
 ### Prerequisites
-* [Visual Studio 2019](https://visualstudio.microsoft.com/downloads/) with [.NET Core 2.2 ](https://dotnet.microsoft.com/download/dotnet-core/2.2)and C# 7.3
+* [Visual Studio 2019 16.5.X](https://visualstudio.microsoft.com/downloads/) with [.NET Core 3.1 ](https://dotnet.microsoft.com/download/dotnet-core/3.1)and C# 8.0
 * [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) server
 * WildStar 16042 client
 
