@@ -18,12 +18,7 @@ To make a copy:
 
 ## Redirecting Your Client to A Test Server
 
-> NOTE: To obtain the necessary files for this step, you will have to ask for them in the Nexus Forever Discord server. Once you have them, follow the steps below.
-
-1. Copy config.json, Newtonsoft.Json.dll, and NexusForever.ClientConnector.exe into your WildStar/Client64 folder.
-2. Right-click the NexusForever.ClientConnector.exe and choose 'Run as administrator.'
-
-This should start the game and get you as far as the WildStar login screen. If you run into a problem, you can ask for help in the #help channel on the Nexus Forever Discord channel. 
+To point your client to the Nexus Forever test server, please check the pinned messages in the #help channel of the Nexus Forever Discord server. Follow the instructions in the pinned message. 
 
 ## Making An Account
 
