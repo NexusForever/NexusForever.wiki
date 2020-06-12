@@ -16,3 +16,5 @@ Nexus Forever is a fan project designed to reverse-engineer the now-defunct Wild
 * [[I want to know how I can contribute to the project.|How-to-Contribute]]
 
 * [[I want to know how to submit a bug.|Bug-Submission-Guide]]
+
+* [[I want to see a list of known issues.|Known-Issues]]
