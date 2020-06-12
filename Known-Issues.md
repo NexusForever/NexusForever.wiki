@@ -16,7 +16,6 @@ This is a list of known issues, along with their temporary workarounds. Please n
 | **Housing:** Porting from one player's skyplot to another will sometimes crash the client.  | Porting to a world location or back to your own plot first seems to reduce the chance of this happening.  |
 | **Housing:** The rename function on skyplots is not updating correctly.  | After renaming your skyplot, you will have to zone away and return in order to see the updated name.  |
 | **Housing:** You will occasionally get a 'residence for that character doesn't exist' error.  | Enter the command **!house teleport [Character Name]** once to fix this issue.  |
-| **Housing:** Deleting decor doesn't update in the crate.  | It IS functioning but won't update until you've relogged.   |
 | **Housing:** Typing '/house decoradd [ID]' instead of '!house decoradd [ID]' will sometimes cause the command to stop working, making it impossible to crate new decor.  | A /reloadui usually fixes this.  |
 | **Housing:** When placing decor not already in your crate, the decor will jump to a different location.  | Add the item to your crate, then place it. (When placing from the housing vendor, you can place, crate, then place again to avoid the issue.)  |
 | **Housing:** After a server restart, placed decor will sometimes shift to a different position on a skyplot.  | Unlink/link the the affected decor items. They should pop it back to where they were before the restart. If a displaced decor item lingers, it was likely a phantom decor that was placed but didn't show until after a reset.   |
