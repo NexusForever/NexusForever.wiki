@@ -15,6 +15,6 @@ Here are some things that have been implemented so far:
 * **Addons** -- Most user-made addons should function just like they did in the live game.
 * **Mail** -- Send and receive mail, items, and money.
 * **Contacts** -- Send friend requests and whispers to other players.
-* **Titles, reputation, rapid transport, datacubes, pets, mail, and more!**
+* **Titles, reputation, rapid transport, datacubes, pets, and more!**
 
 If you want to know more about the project, be sure to check out the [[FAQ|Frequently-Asked-Questions]].
