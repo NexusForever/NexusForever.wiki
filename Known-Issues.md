@@ -15,7 +15,6 @@ This is a list of known issues, along with their temporary workarounds. Please n
 | **Holo-wardrobe:** Helmets/hats equipped as costumes occasionally don't show up.  | Make sure you have a helmet equipped! Items equipped as costume pieces don't like to show if you don't have gear equipped in the corresponding slot.  |
 | **Housing:** Porting from one player's skyplot to another will sometimes crash the client.  | Porting to a world location or back to your own plot first seems to reduce the chance of this happening.  |
 | **Housing:** The rename function on skyplots is not updating correctly.  | After renaming your skyplot, you will have to zone away and return in order to see the updated name.  |
-| **Housing:** The Neighbor/Roommate feature is currently not functional.  | Multiple people can log onto a single character simultaneously in order to co-decorate. NOTE: Only share your account credentials with people you trust!  |
 | **Housing:** You will occasionally get a 'residence for that character doesn't exist' error.  | Enter the command **!house teleport [Character Name]** once to fix this issue.  |
 | **Housing:** Deleting decor doesn't update in the crate.  | It IS functioning but won't update until you've relogged.   |
 | **Housing:** Typing '/house decoradd [ID]' instead of '!house decoradd [ID]' will sometimes cause the command to stop working, making it impossible to crate new decor.  | A /reloadui usually fixes this.  |
