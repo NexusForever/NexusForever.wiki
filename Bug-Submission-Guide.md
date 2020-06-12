@@ -1,5 +1,9 @@
 
-WIP BUG TEMPLATE
+If you encounter a bug while testing the Nexus Forever project, please write up a bug report using the template below. You can post it [here](https://github.com/NexusForever/NexusForever/issues). Please put **[Bug]** in the title for clarity. 
+
+Before you submit a bug, familiarize yourself with our [Project Status page](https://github.com/NexusForever/NexusForever/wiki/Project-Status). Please do NOT submit bugs saying a certain feature isn't yet implemented. Only report bugs you find in features that are currently available. 
+
+***
 
 **Title:** A brief summary of the issue. It helps to include identifying categories, such as UI, Faction, World, Housing, etc. 
 
