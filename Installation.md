@@ -1,4 +1,4 @@
-# This page is no longer updated! See the latest installation guide for Windows [here](https://www.emulator.ws/installation/server-install-guide-windows) or Linux [here](https://www.emulator.ws/installation/server-install-guide-linux)!
+# This page is no longer updated! See the latest installation guide for Windows [here](https://www.emulator.ws/installation/server-install-guide-windows)!
 
 This guide is a quick run through on how to setup NexusForever.
 
