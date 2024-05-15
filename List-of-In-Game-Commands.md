@@ -1,3 +1,4 @@
+# This page is no longer updated! See the latest command documentation [here](https://www.emulator.ws/documentation/command-documentation)!
 
 # Basic In-Game Commands
 
