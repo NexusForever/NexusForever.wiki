@@ -1,4 +1,4 @@
-# This page is no longer updated! See project status [here](https://www.emulator.ws/getting-started/project-status)!
+# This page is no longer updated! See the latest project status [here](https://www.emulator.ws/getting-started/project-status)!
 
 The Nexus Forever project is incomplete, but well underway. The devs are working hard every day to implement more features to the game! 
 
