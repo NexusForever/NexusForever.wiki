@@ -1,3 +1,5 @@
+# This page is no longer updated! See the latest FAQ [here](https://www.emulator.ws/getting-started/faq)!
+
 
 ***
 
