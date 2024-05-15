@@ -1,3 +1,5 @@
+# This page is no longer updated! See the latest installation guide for Linux [here](https://www.emulator.ws/installation/server-install-guide-linux)!
+
 Linux instructions have been provided [ahoiahoi](https://github.com/ahoiahoi), no support outside of this page will be given at this time.  
 More information is provided on the [Windows](https://github.com/NexusForever/NexusForever/wiki/Installation) installation page.
 
