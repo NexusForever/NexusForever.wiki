@@ -1,3 +1,5 @@
+# This page is no longer updated! See client connection guide [here](https://www.emulator.ws/installation/client-connection-guide)!
+
 This is a guide for how to join a test server for the Nexus Forever project. If you would like to set up your own server, you can follow the guide [[here|Server-Setup-Guide]], but keep in mind that this is a complex process best suited to contributing developers.
 
 > NOTE: Nexus Forever is built off the same client that existed at the time of WildStar's shutdown. If you still have that client (updated with the last Live patch), then you are ready to proceed with this guide. 
