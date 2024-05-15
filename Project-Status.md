@@ -1,3 +1,5 @@
+# This page is no longer updated! See project status[here](https://www.emulator.ws/getting-started/project-status)!
+
 The Nexus Forever project is incomplete, but well underway. The devs are working hard every day to implement more features to the game! 
 
 So far, you can [[create your own server|Server-Setup-Guide]] or [[join an existing one|Server-Join-Guide]] to see for yourself how much of the game has been rebuilt. Be sure to check out the [[list of teleport locations|List-of-Teleport-Locations]] and [[list of in-game commands|List-of-In-Game-Commands]] to help you navigate the game.
