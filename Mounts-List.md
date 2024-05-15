@@ -1,3 +1,5 @@
+# This page is no longer updated!
+
 While in-game, you can summon any mount to try it out--even ones that were never released! 
 
 To do so, type the following command in the chat box:
