@@ -1,3 +1,5 @@
+# This page is no longer updated!
+
 This is a list of known issues, along with their temporary workarounds. Please note that specific known issues may vary from server to server, because not all private servers are guaranteed to be running off the same version of the project.
 
 ***
