@@ -1,3 +1,4 @@
+# This page is no longer updated! See the latest contribution guides [here](https://www.emulator.ws/getting-started/contributing)!
 
 If you encounter a bug while testing the Nexus Forever project, please write up a bug report using the template below. You can post it [here](https://github.com/NexusForever/NexusForever/issues). Please put **[Bug]** in the title for clarity. 
 
