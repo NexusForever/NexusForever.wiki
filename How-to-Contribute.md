@@ -1,3 +1,5 @@
+# This page is no longer updated! See the latest contribution guides [here](https://www.emulator.ws/getting-started/contributing)!
+
 There are multiple things you can do to contribute to the Nexus Forever project. Find out more about the different ways you can help below. If you have questions about how to get started, ask for help in the **#help** channel of the Nexus Forever [[Discord|https://discordapp.com/invite/8wT3GEQ]].
 
 
